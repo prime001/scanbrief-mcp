@@ -14,6 +14,7 @@ Stop reading 20 sites. Get the signal.
 |------|-------------|
 | `get_latest_brief` | Get today's full brief — top 10 items with titles, URLs, sources, scores, and AI summaries |
 | `get_brief_item` | Get a specific item by rank (1-10) |
+| `scanbrief_devwatch` | **NEW** — Get signals relevant to YOUR stack. Pass your technologies (e.g. "python,fastapi,react") and get only items that matter to you |
 
 ## Quick Start
 
@@ -64,6 +65,8 @@ Once connected, ask your AI assistant:
 - "What's in today's ScanBrief?"
 - "What's the top tech signal today?"
 - "Show me item 3 from today's brief"
+- "Any news about FastAPI or NATS today?" (uses DevWatch)
+- "Check if there's anything relevant to my stack: python, react, claude, docker"
 
 ## Sources
 
